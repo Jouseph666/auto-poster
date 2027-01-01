@@ -1,0 +1,21 @@
+private/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.log
+.env
+*.key
+*.pem
+credentials*.json
+client_secret*.json
+token*.json
+*.mp4
+*.mov
+*.m4v
+*.webm
+Ready to post/
+Chessbow Ready to post/
+Already posted/
+Needs repair/
+Old versions/

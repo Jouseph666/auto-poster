@@ -1,7 +1,9 @@
 """All settings and limits in one place. Links to the official platform pages are listed in the README."""
+import os
 from pathlib import Path
 
-FOLDER = Path(r"D:\Blender Kit\Ready to post")
+# Your posting folder. Set AUTOPOST_FOLDER, or pass the folder as an argument to Check.cmd.
+FOLDER = Path(os.environ.get("AUTOPOST_FOLDER", "Ready to post"))
 
 # Folders inside FOLDER that are never opened.
 CLOSED = ("Already posted", "Needs repair", "Old versions")
